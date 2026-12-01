@@ -1199,8 +1199,8 @@
       document.getElementById('devDate').value = new Date().toISOString().split('T')[0];
 
       // โหลดค่าที่เคยบันทึกไว้ใน localStorage (ถ้ามี)
-      const savedUrl = localStorage.getItem(STORAGE_KEY_URL);
-      const savedKey = localStorage.getItem(STORAGE_KEY_ANON);
+      const savedUrl = localStorage.getItem(STORAGE_KEY_URL) || "https://jmdmqqegwjndxmczcqmt.supabase.co";
+      const savedKey = localStorage.getItem(STORAGE_KEY_ANON)|| "sb_publishable_dpje5yF_-uwBmek6NKAtIQ_BJFrcj9i";
       if (savedUrl && savedKey) {
         document.getElementById('supabaseUrl').value = savedUrl;
         document.getElementById('supabaseKey').value = savedKey;
